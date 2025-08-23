@@ -20,7 +20,6 @@
 
 - 📄 Know about my experiences [https://www.linkedin.com/in/jaypatil1101/overlay/1635496389243/single-media-viewer/](https://www.linkedin.com/in/jaypatil1101/overlay/1635496389243/single-media-viewer/)
 
-- ⚡ Fun fact **I am National Level Dancer**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
